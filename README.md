@@ -6,21 +6,21 @@
 
 ### Official Demo URL: [https://eaglercraft.us/beta/](https://eaglercraft.us/beta/)
 
-### Download locally: [Singleplayer_Offline_Download_Version.html](https://github.com/LAX1DUDE/eaglercraft-beta/blob/main/stable-download/Singleplayer_Offline_Download_Version.html)
+### Download locally: [Singleplayer_Offline_Download_Version.html](https://github.com/JJminecraftguy/Eaglercraft-Beta-1.3/blob/main/stable-download/Singleplayer_Offline_Download_Version.html)
 
-**Host the singleplayer client: [singleplayer-download.zip](https://github.com/LAX1DUDE/eaglercraft-beta/blob/main/stable-download/singleplayer-download.zip)**
+**Host the singleplayer client: [singleplayer-download.zip](https://github.com/JJminecraftguy/Eaglercraft-Beta-1.3/blob/main/stable-download/singleplayer-download.zip)**
 
-**Host singleplayer and multiplayer: [multiplayer-download.zip](https://github.com/LAX1DUDE/eaglercraft-beta/blob/main/stable-download/multiplayer-download.zip)**
+**Host singleplayer and multiplayer: [multiplayer-download.zip](https://github.com/JJminecraftguy/Eaglercraft-Beta-1.3/blob/main/stable-download/multiplayer-download.zip)**
 
 ## Technical Details
 
-**Discord server: [https://discord.gg/Ekzcgs3DKZ](https://discord.gg/Ekzcgs3DKZ)**
+**Discord server: [https://discord.gg/cBZYchEKBH](https://discord.gg/cBZYchEKBH)**
 
 The game saves worlds to your browser's persistent local storage via [IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API), the vanilla MCRegion chunk loader has been rewritten to store chunks as single files instead, without compression to speed up load and save times. These files are then stored in an IndexedDB table in the browser's local storage as ArrayBuffers with string keys describing the coordinates of the chunk.
 
 This is done because there is no efficient way to emulate a `java.nio.RandomAccessFile` using IndexedDB. Browser already implement IndexedDB using a storage system similar to MCRegion by default, which will group many small objects together into single large files. Therefore storing each chunk as a single virtual file in IndexedDB will not cause the severe fragmentation issues and folder lag like the original Minecraft Classic chunk storage did.
 
-### A list of item, block, and entity IDs can be found here: [ITEM-IDs.md](https://github.com/LAX1DUDE/eaglercraft-beta/blob/main/ITEM-IDs.md)
+### A list of item, block, and entity IDs can be found here: [ITEM-IDs.md](https://github.com/JJminecraftguy/Eaglercraft-Beta-1.3/blob/main/ITEM-IDs.md)
 
 **Singleplayer Commands:**
 - `/help` list all available commands
@@ -36,7 +36,7 @@ To change any textures and stuff, make your changes in `lwjgl-rundir/resources` 
 
 **Make sure you install java and add it to your PATH, or these scripts will not work.**
 
-To compile the server, read the [readme.txt](https://github.com/LAX1DUDE/eaglercraft-beta/blob/main/bukkit/readme.txt) in the `bukkit` folder.
+To compile the server, read the [readme.txt](https://github.com/JJminecraftguy/Eaglercraft-Beta-1.3/blob/main/bukkit/readme.txt) in the `bukkit` folder.
 
 **To run the desktop java runtime**, create a new java project in an IDE. Link `src/main/java` and `src/lwjgl/java` as source folders, and add all jars in the `lwjgl-rundir` folder to your build path. Create a run configuration and set the main class to `net.lax1dude.eaglercraft.MinecraftMain`, and then set the working directory to `lwjgl-rundir`. The client should then launch with no errors, if not then re-read the previous two sentances and try again.
 
@@ -61,7 +61,7 @@ If you're genuinely stuck then join **[https://discord.gg/KMQW9Uvjyq](https://di
 ### Steps:
 
 1. **Make sure java is installed and on your system PATH**
-2. Download and extract **[multiplayer-download.zip](https://github.com/LAX1DUDE/eaglercraft-beta/blob/main/stable-download/multiplayer-download.zip)** to a new folder
+2. Download and extract **[multiplayer-download.zip](https://github.com/JJminecraftguy/Eaglercraft-Beta-1.3/blob/main/stable-download/multiplayer-download.zip)** to a new folder
 3. Go in the `server` folder
 4. If on windows, double click `run.bat`
 5. If on mac or linux, open terminal and run `chmod +x run_unix.sh`, and then `./run_unix.sh`
@@ -83,10 +83,10 @@ If you're genuinely stuck then join **[https://discord.gg/KMQW9Uvjyq](https://di
     
     **To change this behavior, edit `eagler.yml` in the `server` folder.**
     
-7. Launch the **[offline download version](https://github.com/LAX1DUDE/eaglercraft-beta/blob/main/stable-download/Singleplayer_Offline_Download_Version.html)** from this repository and then set your username to the username you used with `set-password` on in the previous step
+7. Launch the **[offline download version](https://github.com/JJminecraftguy/Eaglercraft-Beta-1.3/blob/main/stable-download/Singleplayer_Offline_Download_Version.html)** from this repository and then set your username to the username you used with `set-password` on in the previous step
 8. Click 'Multiplayer' on the main menu, enter `127.0.0.1:25565` as the server address, and then enter the password you set on your username in Step 6.
 9. Click 'Connect', you should be able to join the server. If not, check that the `run.bat` window is still open, and that you entered the correct username and password that you used with `set-password` on Step 6.
-10. **If you're okay checking for regular updates to the offline download version [here](https://github.com/LAX1DUDE/eaglercraft-beta/blob/main/stable-download/Singleplayer_Offline_Download_Version.html), or using [https://g.eags.us/eaglercraft/beta/](https://g.eags.us/eaglercraft/beta/) for WSS connections, you are now finished. Look up a guide on google to figure out how to port forward 25565 on your router to play from outside of your local network.**
+10. **If you're okay checking for regular updates to the offline download version [here](https://github.com/JJminecraftguy/Eaglercraft-Beta-1.3/blob/main/stable-download/Singleplayer_Offline_Download_Version.html), or using [https://g.eags.us/eaglercraft/beta/](https://g.eags.us/eaglercraft/beta/) for WSS connections, you are now finished. Look up a guide on google to figure out how to port forward 25565 on your router to play from outside of your local network.**
 11. **If you want to host your own web site with the client too, upload the contents of the `web` folder from the zip file you downloaded in Step 2 onto your website. If the website is HTTPS then the client will only be able to connect to a server running on WSS.**
 12. **To get WSS, buy a domain and install nginx on your server as a reverse proxy with an SSL certificate for the domain**
 13. To make your client auto connect to your server, put the `?server=<your server's ip>` parameter in the URL to your site
